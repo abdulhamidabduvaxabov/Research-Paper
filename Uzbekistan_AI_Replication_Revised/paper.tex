@@ -1,0 +1,325 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.05in,top=1in,bottom=1in]{geometry}
+\usepackage{amsmath,booktabs}
+\linespread{1.16}
+\setlength{\parindent}{1.35em}
+\setlength{\parskip}{3pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{7pt}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries The Gap Between AI Exposure and~Reported~Workplace~Use:\par}
+\vspace{6pt}
+{\large Evidence from Uzbekistan\par}
+\vspace{9pt}
+December 2026
+\end{center}
+\begin{abstract}
+How much can occupational statistics reveal about workers whose jobs are classified as exposed to artificial intelligence (AI) but who report no AI use at work? This paper combines published exposure estimates based on a 2024 survey with reported use in March 2026 and employment weights for 2025. The five groups with paired estimates account for 41.4\% of modeled employment in Uzbekistan. If the two sets of rates apply simultaneously to a common population, pooled rates place the share exposed and reporting no use between 7.9\% and 39.5\%. Retaining occupation narrows the interval to 16.3--37.9\%, a 31.5\% reduction in width. Three occupational blocks preserve both endpoints. Clerical support contributes most to the minimum, but service and sales accounts for 41.3\% of the interval width. These conditional results cannot establish job displacement.
+\end{abstract}
+\noindent\textbf{JEL codes:} C14, J24, O33\par
+\noindent\textbf{Keywords:} artificial intelligence, occupational exposure, partial identification, Uzbekistan
+\section{Introduction}
+In Uzbekistan, about 82\% of clerical support workers hold jobs classified as having medium or high AI exposure, while 27\% report using AI at work. Among professionals the ordering reverses. About 26\% are classified as exposed, yet 48\% report using AI (World Bank, 2026, p.~40). What do these contrasts reveal about how often exposure and nonuse coincide?
+
+Subtracting the use rate from the exposure rate gives a net difference. It would equal the share exposed and reporting no use only if all users belonged to the exposed category. The professional figures rule out that assumption in a population with the stated rates.
+
+This paper measures how much information is lost when the two rates are pooled across occupations. The World Bank documents the differences. The contribution here is to derive feasible joint shares, decompose the change in the bounds and test which occupational comparisons survive changes in the inputs. It then considers a survey design question. If a researcher could obtain an exact cross-tabulation for one group, which would be most informative? Service and sales leads by this criterion, although clerical support has the highest minimum share. Section 7 derives this distinction from group size and the two margins.
+\newpage
+\section{Related literature}
+\subsection{From technological capability to labor demand}
+An occupation combines tasks. Automating one can increase demand for the others if a lower price expands output or if the remaining tasks become more valuable (Autor, 2015). Acemoglu and Restrepo (2019) distinguish the displacement of labor from existing tasks from the creation of new tasks in which labor has a comparative advantage. Both mechanisms can operate in the same occupation. A clerical employee might spend less time drafting a form and more time checking exceptions. An exposure score alone cannot tell us how total demand for that employee changes.
+
+Different indices address different parts of this process. Felten, Raj, and Seamans (2021) link AI applications to occupational abilities. Eloundou et al. (2024) narrow the technology to large language models and ask which work activities they could accelerate. Pizzinelli et al. (2023) incorporate the extent to which AI complements human work. An occupation can rank highly on technical exposure and still require people to take responsibility for decisions.
+
+The ILO studies of Gmyrek, Berg, and Bescond (2023) and Gmyrek et al. (2025) highlight the concentration of exposure in clerical work and the scope for changes within jobs. This makes clerical work a useful comparison group in Uzbekistan. It does not justify assigning the same task bundle to every clerk. This study takes the threshold in the published country figure as given and examines a separate question about the people who cross it.
+
+\subsection{What adoption studies actually measure}
+The unit of observation matters. In the US Annual Business Survey, technology adoption is concentrated among larger firms (Acemoglu et al., 2022). Counting firms and counting workers can consequently give different pictures of diffusion. Job postings add another distinction. Acemoglu et al. (2020) find changes in hiring at establishments exposed to AI without a discernible relationship with employment or wage growth at broader occupational and industry levels. A vacancy series would help study recruitment. It would leave the behavior of incumbent workers unobserved.
+
+Bick, Blandin, and Deming (2024) ask US workers about use over a specified week. Their estimates differ substantially between any use and use every workday. A worker who used AI once to translate a message may answer yes to a general question while spending almost all working hours on tasks unaffected by AI. Such a response is consistent with a low exposure classification.
+\newpage
+\subsection{Productivity, access and local task content}
+Noy and Zhang (2023) randomized access to ChatGPT for professional writing assignments and found faster completion and higher quality. Brynjolfsson, Li, and Raymond (2025) study a workplace rollout among support agents and find larger gains among less experienced workers. Both designs examine specified tools in defined settings. Humlum and Vestergaard (2025) link Danish survey responses to administrative records and document changes in work organization without comparable early changes in average earnings. A productivity gain on a task, adoption by a worker and an earnings gain are three distinct outcomes.
+
+The distinction matters when transferring exposure estimates across countries. Gmyrek, Winkler, and Garganta (2024) show how limited digital access can constrain potential benefits in Latin America. Gmyrek, Viollaz, and Winkler (2026) find that workers in developing economies perform fewer nonroutine analytical tasks even within occupations classified as highly exposed. A local estimate can therefore differ from an international benchmark for two reasons. The infrastructure needed for use may be missing, or the actual work may differ from the tasks behind the benchmark.
+
+\subsection{Uzbekistan and the missing joint distribution}
+Uzbekistan's Digital Inclusion Project targets skills and employment opportunities in remote areas (World Bank, 2023). The monthly Listening to the Citizens of Uzbekistan survey provides a way to study workers' circumstances (World Bank, 2025). Its 2026 findings complicate a simple connectivity explanation. The World Bank (2026, pp.~40--41) reports widespread internet access alongside difficulties with basic file handling among many clerical workers. The published occupational averages do not reveal whether those reporting difficulties are the people reporting no AI use.
+
+This is an ecological inference problem. Manski (2003) and Ho and Rosen (2015) describe how to characterize the set of values consistent with limited information. Elzayn et al. (2025) examine how restrictions on the direction of associations can tighten ecological bounds. In this application, workers with greater exposure could have more opportunities to use AI, but their employers could also impose stricter controls. Section 6 considers the first possibility as a sensitivity test.
+
+The World Bank has already documented the occupational contrast. The unresolved question in its published figure is how much of the joint distribution can be recovered from the two columns. This paper compares all ways of grouping the five occupations and asks where observing a joint table would reduce uncertainty most. These calculations use established methods and make no claim of a new exposure index.
+\newpage
+\section{Data and measurement}
+\subsection{Occupational exposure and reported use}
+Task indices measure the technical scope for changes to work. A job can contain both tasks that lend themselves to automation and tasks that require human judgment (Gmyrek et al., 2025). The empirical measure here is the share of workers above a classification threshold. It is distinct from the share of tasks that can be automated.
+
+Both series come from World Bank (2026, Box 2.1, Figure B2.1.1). Exposure draws on the 2024 Uzbekistan Household Survey. Following the exposure framework of Gmyrek, Viollaz, and Winkler (2026), the Bank approximates the composition of each broad occupation using the distribution of more detailed occupations in the Kyrgyz Republic. For example, a different mix of retail and other service jobs in the two countries could bias the service estimate.
+
+The March 2026 Listening to Uzbekistan survey asks employed respondents whether they personally use AI in their job. It covers AI broadly. The question does not establish which technology respondents used or how often. The classification and the survey response can therefore differ even when both are accurate.
+
+\subsection{Employment weights and coverage}
+The analysis uses ILOSTAT modeled employment in 2025, an intervening year. Groups 1 through 5 of ISCO-08 have two visible bars. No exposure value is assigned to groups 6, 7 or 9, whose exposure bars are not visible. The Bank omits group 8 because of limited observations. Selecting paired bars favors groups with visible exposure. The covered population comprises 5.839 million of 14.093 million employed persons.
+\begin{table}[h!]
+\centering
+\caption{Employment and AI indicators by occupational group}
+\begin{tabular}{lrrrr}
+\toprule
+Occupation & Employment & Weight & Exposure & Use \\
+ & (thousands) & (\%) & (\%) & (\%) \\
+\midrule
+1. Managers & 508.5 & 8.7 & 11.4 & 42.5 \\
+2. Professionals & 1,506.1 & 25.8 & 25.9 & 48.0 \\
+3. Technicians and associate professionals & 909.2 & 15.6 & 18.9 & 14.4 \\
+4. Clerical support workers & 926.0 & 15.9 & 82.4 & 27.2 \\
+5. Service and sales workers & 1,988.7 & 34.1 & 46.3 & 26.2 \\
+\midrule
+Covered groups & 5,838.5 & 100.0 & 39.5 & 31.6 \\
+\bottomrule
+\end{tabular}
+\par\small\raggedright\textit{Notes:} Employment is measured in thousands of persons from the International Labour Organization (2026). Rates are approximate readings from World Bank (2026). The final row weights the rates by unrounded employment. Rounding affects displayed totals. Appendix A describes extraction.
+\end{table}
+\newpage
+\section{Empirical framework}
+\subsection{The target quantity}
+Consider a hypothetical population with the occupational weights in Table 1. Within group $g$, let $E=1$ denote medium or high exposure and $U=1$ denote reported AI use. Let $e_g$ and $u_g$ be their respective probabilities. The maintained assumption is that both published margins apply to this population at the same time. The source years differ, and the available aggregates cannot establish that assumption.
+
+The target is the share of all workers in the covered groups who are exposed and report no use. With $N_g$ denoting employment, define
+\begin{equation}
+ b_g=P(E=1,U=0\mid g),\qquad w_g=\frac{N_g}{\sum_j N_j},\qquad B=\sum_g w_g b_g.
+\end{equation}
+The denominator includes workers below the exposure threshold. A question about nonuse among exposed workers alone would require a different denominator.
+
+\begin{table}[h!]
+\centering
+\caption{Feasible joint probabilities within occupation $g$}
+\begin{tabular}{lccc}
+\toprule
+Classification & Reports use & Reports no use & Total \\
+\midrule
+Exposed & $e_g-b_g$ & $b_g$ & $e_g$ \\
+Below threshold & $u_g-e_g+b_g$ & $1-u_g-b_g$ & $1-e_g$ \\
+\midrule
+Total & $u_g$ & $1-u_g$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sharp bounds}
+Requiring all four cells of Table 2 to be nonnegative gives the Fr\'echet bounds
+\begin{equation}
+ L_g=\max(0,e_g-u_g)\ \leq\ b_g\ \leq\ \min(e_g,1-u_g)=H_g.
+\end{equation}
+Any value in this interval produces a valid table with the stipulated margins. Since no constraints link the groups, their endpoints can be attained simultaneously. The resulting bounds on $B$ are sharp conditional on the margins:
+\begin{equation}
+ L=\sum_g w_g L_g,\qquad H=\sum_g w_g H_g.
+\end{equation}
+For example, at most 27.2\% of clerical workers can be both exposed and users, leaving at least 55.2\% exposed and reporting no use. At the opposite extreme, the entire 72.8\% reporting no use can fit inside the exposed group. No assumption about independence is needed.
+\newpage
+\section{Results}
+\subsection{What pooling conceals}
+Let $\bar e$ and $\bar u$ be employment weighted means. If only these means were known, equation (2) would give $L_0=\max(0,\bar e-\bar u)$ and $H_0=\min(\bar e,1-\bar u)$. Define $D_+$ as the weighted sum of positive exposure minus use differences and $D_-$ as the weighted sum of their negative magnitudes. Then
+\begin{equation}
+ L-L_0=D_+-\max(0,D_+-D_-)=\min(D_+,D_-).
+\end{equation}
+Here $D_+$ is 16.30 percentage points. Professionals and managers contribute 5.70 and 2.71 points to $D_-$, respectively. Pooling allows these differences to offset those in other occupations, reducing the minimum by 8.41 points.
+
+\begin{table}[h!]
+\centering
+\caption{Bounds on the share exposed and reporting no AI use}
+\begin{tabular}{lrrrr}
+\toprule
+ & Lower (\%) & Upper (\%) & Lower (000s) & Upper (000s) \\
+\midrule
+Managers & 0.0 & 11.4 & 0 & 58 \\
+Professionals & 0.0 & 25.9 & 0 & 390 \\
+Technicians and associates & 4.5 & 18.9 & 41 & 172 \\
+Clerical support & 55.2 & 72.8 & 511 & 674 \\
+Service and sales & 20.1 & 46.3 & 400 & 921 \\
+\midrule
+Occupations retained & 16.3 & 37.9 & 952 & 2,215 \\
+Occupations pooled & 7.9 & 39.5 & 461 & 2,304 \\
+\bottomrule
+\end{tabular}
+\par\small\raggedright\textit{Notes:} Each percentage uses the employment of its own row. Both summary rows use the same five groups. Counts scale feasible shares by modeled employment and are illustrative. They are neither observed counts nor forecasts of job losses.
+\end{table}
+
+Only clerical support has exposure plus use above 100\%. At least 9.6\% of this group must be in both categories. With a 15.86\% employment weight, that restriction lowers the pooled upper bound by 1.52 percentage points. Together the restrictions reduce interval width from 31.56 to 21.63 points, a 31.5\% reduction using unrounded endpoints.
+
+\subsection{Ranking by share and by number}
+The clerical minimum exceeds the service and sales maximum by 8.9 percentage points. Yet service and sales employs more than twice as many people. Its feasible count extends both below and above the clerical interval. Either group could have the larger number of exposed nonusers, even if the margins were exact.
+\newpage
+\section{Sensitivity and interpretation}
+\subsection{Measurement and composition}
+Allow each margin to move independently by up to $d$ in either direction, subject to the unit interval. Monotonicity of equation (2) gives the outer endpoints
+\begin{equation}
+ L_g(d)=\max(0,e_g-u_g-2d),\qquad H_g(d)=\min(1,e_g+d,1-u_g+d).
+\end{equation}
+The deviations represent scenarios. The published figure supplies no sampling errors from which to calibrate them.
+\begin{table}[h!]
+\centering
+\caption{Sensitivity to measurement and employment composition}
+\begin{tabular}{lrr}
+\toprule
+Specification & Lower (\%) & Upper (\%) \\
+\midrule
+Baseline, 2025 weights & 16.30 & 37.93 \\
+Unrounded chart geometry & 16.31 & 37.94 \\
+Maximum change of 0.5 percentage points & 15.65 & 38.43 \\
+Maximum change of 5 percentage points & 10.61 & 42.93 \\
+Maximum change of 10 percentage points & 5.62 & 47.93 \\
+\midrule
+2024 employment weights & 16.35 & 37.93 \\
+2015 employment weights & 16.70 & 37.87 \\
+Excluding clerical support, 2025 weights & 8.97 & 31.36 \\
+\bottomrule
+\end{tabular}
+\par\small\raggedright\textit{Notes:} The first panel holds employment fixed. The second holds the AI rates fixed and normalizes weights over the included occupations. Historical weights do not measure historical use. Extra decimal places show computational differences, not survey precision.
+\end{table}
+
+The clerical ranking is more fragile than the baseline comparison suggests. In percentage points, a tie with service and sales first becomes feasible when $55.2-2d=46.3+d$, or $d=2.97$ points after rounding. The data cannot establish whether differences across years or the borrowed occupational mix introduce errors of this size.
+
+\subsection{Positive association within occupations}
+Suppose that, within each group, the probability of use among exposed workers is at least as high as among other workers. Then $P(E=1,U=1\mid g)\geq e_gu_g$. Since the joint probability equals $e_g-b_g$, the lower endpoint stays fixed and the upper endpoint becomes
+\begin{equation}
+ H^{+}=\sum_g w_g e_g(1-u_g)=0.2772.
+\end{equation}
+The resulting range is 16.3--27.7\%. Conditional independence attains the upper endpoint. It would be a strong assumption to report that endpoint as a point estimate. Neither within-group association nor independence can be tested with the published margins.
+\newpage
+\section{The value of additional information}
+\subsection{How many occupational categories are necessary?}
+Consider a statistical agency that can publish only grouped rates. For any partition of the five occupations, form employment weighted averages within each block and apply equations (2) and (3) to those blocks. There are 52 distinct partitions, including complete pooling and separate publication. Table 5 reports the narrowest interval at each level of detail.
+
+\begin{table}[h!]
+\centering
+\caption{Most informative grouping at each level of detail}
+\begin{tabular}{rlrrr}
+\toprule
+Blocks & Groups in each block & Lower (\%) & Upper (\%) & Width (pp) \\
+\midrule
+1 & 12345 & 7.89 & 39.46 & 31.56 \\
+2 & 12 / 345 & 16.30 & 39.46 & 23.15 \\
+3 & 12 / 35 / 4 & 16.30 & 37.93 & 21.63 \\
+4 & 12 / 3 / 4 / 5 & 16.30 & 37.93 & 21.63 \\
+5 & 1 / 2 / 3 / 4 / 5 & 16.30 & 37.93 & 21.63 \\
+\bottomrule
+\end{tabular}
+\par\small\raggedright\textit{Notes:} Digits refer to Table 1. A slash separates blocks. One minimizing partition is shown for each block count. Widths use full precision. A percentage point is denoted by pp.
+\end{table}
+For the lower bound, equation (4) shows why managers and professionals can be combined. Both have use above exposure. The other three groups have exposure above use. Combining occupations on the same side of that threshold leaves the lower bound unchanged.
+
+For the upper bound, write $H_g=e_g-\max(0,e_g+u_g-1)$. Pooling leaves this endpoint unchanged when all members of a block lie on the same side of $e_g+u_g=1$. Only clerical support crosses this second threshold. Separating it from technicians and service workers preserves the upper bound as well. Thus three blocks suffice and two cannot preserve both endpoints here.
+
+This result depends on the signs in the current data. It concerns a single aggregate target. The three blocks would obscure differences between technicians and service workers that are important for comparing occupations or designing a survey. The exercise assumes that the block margins are computed using identical employment weights for both series.
+\newpage
+\subsection{Where would a linked survey be most informative?}
+Suppose a follow-up study could learn the exact overlap in one occupation, keeping both original margins fixed. For any feasible answer, the width removed from the aggregate interval would be
+\begin{equation}
+ V_g=w_g(H_g-L_g)=w_g\min(e_g,1-e_g,u_g,1-u_g).
+\end{equation}
+The first equality follows from additivity. The second follows by considering whether $e_g$ exceeds $u_g$ and whether their sum exceeds one. A large occupation can contribute little uncertainty if one of its margins is close to zero or one.
+
+\begin{table}[h!]
+\centering
+\caption{Contributions to the lower bound and interval width}
+\begin{tabular}{lrrr}
+\toprule
+Group & Lower bound (pp) & Width (pp) & Share of width (\%) \\
+\midrule
+Managers & 0.00 & 0.99 & 4.6 \\
+Professionals & 0.00 & 6.68 & 30.9 \\
+Technicians and associates & 0.70 & 2.24 & 10.4 \\
+Clerical support & 8.75 & 2.79 & 12.9 \\
+Service and sales & 6.85 & 8.92 & 41.3 \\
+\midrule
+All five & 16.30 & 21.63 & 100.0 \\
+\bottomrule
+\end{tabular}
+\par\small\raggedright\textit{Notes:} The first two columns multiply group endpoints or widths by employment shares. The final column divides each width contribution by total width. Rounded entries may not sum to the displayed totals.
+\end{table}
+
+Clerical support contributes most to the minimum, yet its overlap is relatively constrained. Among service and sales workers the possible share ranges from 20.1\% to 46.3\%, and this group accounts for about one third of covered employment. Observing its overlap exactly would reduce the aggregate width from 21.63 to 12.71 points. Observing the clerical overlap instead would leave 18.84 points.
+
+Professionals have a zero lower bound and still account for 30.9\% of uncertainty. A zero minimum means that all exposed professionals could be users. It leaves open the opposite possibility that none are users. Together, professionals and service workers account for 72.1\% of width using unrounded inputs. The ranking of the largest contributor survives the five and ten point perturbation envelopes in Table 4. This compares widths of the enlarged sets, not all rankings under every perturbation.
+\newpage
+\section{Discussion and implications}
+\subsection{A measurement priority for Uzbekistan}
+The best occupation to investigate depends on the question. To understand the largest unavoidable overlap of exposure and nonuse under the baseline assumptions, clerical work offers a natural starting point. To narrow the aggregate interval, the service and sales group offers more information. This distinction matters for an agency deciding whether to study barriers to adoption or improve a national survey.
+
+A practical extension to the existing household survey would record occupation at a detailed level, the main tasks performed in the previous week and use of specific AI tools for those tasks. Separate questions about employer permission, access, language support and reasons for nonuse would help distinguish a prohibited use from a task for which the worker sees no benefit. An independent coding team could classify tasks before seeing the reported use response.
+
+The first validation exercise would compare the observed joint share with bounds reconstructed from the same respondents. The share must lie inside that interval by construction. A failure would signal inconsistent coding or weights. A more informative test would then compare local exposure rates with those based on the borrowed occupational mix. This would measure a source of error that the current sensitivity exercises can only illustrate.
+
+\subsection{Limits of the evidence}
+The exposure and use measures differ in date, population and technological scope. If the two rates do not describe a common population, the bounds apply only to the constructed example. Even perfect digitization cannot solve this problem. Published bar heights also provide no design information for estimating sampling uncertainty. The intervals represent feasible combinations, not confidence intervals.
+
+Comparing survey designs by width alone assumes exact information at equal cost. Actual sampling priorities depend on response rates, survey design, measurement error and cost per interview. The analysis cannot establish the return to a training program. Estimating that return would require a separate evaluation with observed outcomes and a credible comparison group.
+
+\section{Conclusion}
+Across five occupational groups, retaining occupational information reduces the feasible interval by 31.5\%. Three carefully chosen blocks preserve the full interval in these data. Clerical workers contribute most to its lower endpoint, while service and sales workers account for the largest share of its width. The next empirical step is to measure tasks and AI use together. The existing evidence cannot determine how many jobs will disappear.
+\newpage
+\section*{References}
+\small
+\noindent Acemoglu, D., and P. Restrepo. 2019. Automation and New Tasks: How Technology Displaces and Reinstates Labor. Journal of Economic Perspectives 33(2), 3--30. doi:10.1257/jep.33.2.3.
+
+\noindent Acemoglu, D., D. Autor, J. Hazell, and P. Restrepo. 2020. AI and Jobs: Evidence from Online Vacancies. NBER Working Paper 28257. doi:10.3386/w28257.
+
+\noindent Acemoglu, D., et al. 2022. Automation and the Workforce: A Firm-Level View from the 2019 Annual Business Survey. NBER Working Paper 30659. doi:10.3386/w30659.
+
+\noindent Autor, D. H. 2015. Why Are There Still So Many Jobs? The History and Future of Workplace Automation. Journal of Economic Perspectives 29(3), 3--30. doi:10.1257/jep.29.3.3.
+
+\noindent Bick, A., A. Blandin, and D. J. Deming. 2024. The Rapid Adoption of Generative AI. NBER Working Paper 32966. doi:10.3386/w32966.
+
+\noindent Brynjolfsson, E., D. Li, and L. R. Raymond. 2025. Generative AI at Work. Quarterly Journal of Economics 140(2), 889--942. doi:10.1093/qje/qjae044.
+
+\noindent Eloundou, T., S. Manning, P. Mishkin, and D. Rock. 2024. GPTs are GPTs: Labor Market Impact Potential of LLMs. Science 384, 1306--1308. doi:10.1126/science.adj0998.
+
+\noindent Elzayn, H., J. Goldin, C. Guage, D. E. Ho, and C. Morton. 2025. Monotone Ecological Inference. NBER Working Paper 34285. doi:10.3386/w34285.
+
+\noindent Felten, E., M. Raj, and R. Seamans. 2021. Occupational, Industry, and Geographic Exposure to Artificial Intelligence: A Novel Dataset and Its Potential Uses. Strategic Management Journal 42, 2195--2217. doi:10.1002/smj.3286.
+
+\noindent Gmyrek, P., J. Berg, and D. Bescond. 2023. Generative AI and Jobs: A Global Analysis of Potential Effects on Job Quantity and Quality. ILO Working Paper 96. doi:10.54394/FHEM8239.
+
+\noindent Gmyrek, P., H. Winkler, and S. Garganta. 2024. Buffer or Bottleneck? Employment Exposure to Generative AI and the Digital Divide in Latin America. World Bank Policy Research Working Paper 10863. doi:10.1596/1813-9450-10863.
+
+\newpage
+\noindent Gmyrek, P., et al. 2025. Generative AI and Jobs: A Refined Global Index of Occupational Exposure. ILO Working Paper 140. doi:10.54394/HETP0387.
+
+\noindent Gmyrek, P., M. Viollaz, and H. Winkler. 2026. Disruption without Dividend? How the Digital Divide and Task Differences Split GenAI's Global Impact. World Bank Policy Research Working Paper 11328. doi:10.1596/1813-9450-11328.
+
+\noindent Ho, K., and A. M. Rosen. 2015. Partial Identification in Applied Research: Benefits and Challenges. NBER Working Paper 21641. doi:10.3386/w21641.
+
+\noindent Humlum, A., and E. Vestergaard. 2025. Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI. NBER Working Paper 33777. doi:10.3386/w33777.
+
+\noindent International Labour Organization. 2026. ILOSTAT. Employment by Sex and Occupation, ILO Modelled Estimates (Thousands). Uzbekistan, EMP\_2EMP\_SEX\_OCU\_NB\_A. Accessed December 27, 2026.
+
+\noindent Manski, C. F. 2003. Partial Identification of Probability Distributions. Springer. doi:10.1007/b97478.
+
+\noindent Noy, S., and W. Zhang. 2023. Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence. Science 381, 187--192. doi:10.1126/science.adh2586.
+
+\noindent Pizzinelli, C., A. J. Panton, M. Mendes Tavares, M. Cazzaniga, and L. Li. 2023. Labor Market Exposure to AI: Cross-Country Differences and Distributional Implications. IMF Working Paper 23/216.
+
+\noindent World Bank. 2023. World Bank to Support Uzbekistan in Developing the Digital Economy and Creating New Jobs in the Information Technology Sector. November 30.
+
+\noindent World Bank. 2025. Study: Listening to the Citizens of Uzbekistan. March 11.
+
+\noindent World Bank. 2026. Making AI Work: Jobs, Firms, and Productivity. Europe and Central Asia Economic Update, October. Washington, DC. Box 2.1, pp. 40--41. doi:10.1596/978-1-4648-2366-4.
+
+\normalsize
+\newpage
+\section*{Appendix A. Data construction and replication}
+\textbf{Chart reconstruction.} The extraction routine reads the heights of vector rectangles in Figure B2.1.1 on printed page 40. The distance between the 20 and 100 percent labels divided by 0.8 gives a full scale of 129.849 PDF points. A bar of height 107.015 points thus represents approximately 82.4\%. Baseline calculations round each input to one decimal percentage point. The chart values are adapted under CC BY 3.0 IGO. The calculations and interpretation are independent.
+
+\textbf{Employment.} The replication selects country UZB, source XA:2176, both sexes combined and ISCO-08 major groups 1 through 5. The national denominator comes from the separate total line. All occupation rows together reconcile with the total to within rounding. No individual records were linked. The 2025 estimates are used as standardization weights. Using them as survey design weights would require information that the figure does not provide.
+
+\textbf{Numerical test.} A linear program assigns four nonnegative cell probabilities to each group. They sum to one within group and satisfy the two margins, either exactly or within the stated tolerance. Minimizing and maximizing the weighted exposed nonuser cells reproduces the analytical endpoints for all 28 combinations of four weight years and seven tolerances in the replication files.
+
+\textbf{External validity.} To see the cost of missing coverage, let $c$ denote the covered employment share. If nothing is assumed about the remaining workers, the national envelope is $[cL,cH+1-c]$, or 6.8--74.3\%. This deliberately weak exercise discards even the available use rates outside the five groups. It explains why the main results are confined to the covered population.
+
+\textbf{Partition check.} Each new occupation either joins one existing block or starts a new block. Iterating this rule generates 1, 15, 25, 10 and 1 partitions for one through five blocks. For every partition the program recomputes block margins before evaluating the bounds. The replication archive reports all 52 results, including ties.
+
+\textbf{Data availability.} The archive includes the employment extract, a file of chart coordinates, analysis scripts and a source register. The original chart can be reconstructed from the report using the documented file hash. No confidential survey records were accessed.
+\end{document}
