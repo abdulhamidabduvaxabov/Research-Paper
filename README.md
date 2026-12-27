@@ -1,9 +1,5 @@
 # The Gap Between AI Exposure and Reported Workplace Use: Evidence from Uzbekistan
 
-**Research draft · December 2026 · Not peer reviewed**
-
-> **AI disclosure:** The code, calculations and text of this project were generated with AI (ChatGPT). It is shared by Abdulhamid Abduvaxabov as a learning project and should not be read as his independent original research.
-
 📄 [**Read the paper (PDF)**](Uzbekistan_AI_Exposure_Revised.pdf)
 
 ## Overview
